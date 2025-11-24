@@ -1,0 +1,152 @@
+/* Reset básico */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background-color: #ffffff;
+  color: #000000;
+}
+
+/* Cabeçalho */
+header {
+  background-color: #414149;
+  color: rgb(255, 255, 255);
+  text-align: center;
+  padding: 2rem;
+}
+
+.foto-perfil {
+  width: 190px;
+  height: 190px;
+  border-radius: 50%; /* deixa redonda */
+  border: 3px solid #fff;
+  margin-bottom: 1rem;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.5rem;
+}
+
+.subtitulo {
+  font-size: 1.2rem;
+  margin-top: 0.5rem;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 1rem;
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* Seções */
+section {
+  padding: 2rem;
+  max-width: 800px;
+  margin: auto;
+}
+
+h2 {
+  color: #004080;
+  margin-bottom: 1rem;
+}
+
+/* Lista de habilidades */
+#habilidades ul {
+  list-style: square;
+  padding-left: 1.5rem;
+}
+
+/* Projetos */
+.secao-projetos {
+  display: flex;
+  flex-direction: column; /* força empilhar */
+  gap: 1rem;
+}
+
+.card-projeto {
+  background-color: white;
+  border: 1px solid #ddd;
+  padding: 1rem;
+  flex: 1 1 300px;
+  border-radius: 8px;
+}
+
+.card-projeto h3 {
+  margin-top: 0;
+}
+
+/* Botão */
+.botao {
+  display: inline-block;
+  background-color: #004080;
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  text-decoration: none;
+}
+
+.botao:hover {
+  background-color: #0066cc;
+}
+
+/* Rodapé */
+footer {
+  background-color: #eee;
+  text-align: center;
+  padding: 1.5rem;
+}
+
+footer a {
+  color: #004080;
+}
+
+.creditos {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  color: #666;
+}
+/* Links gerais */
+a {
+  color: #004080;
+  text-decoration: none;
+  transition: color 0.3s, transform 0.3s;
+}
+
+/* Efeito hover */
+a:hover {
+  color: #ff6600;          /* muda a cor ao passar o mouse */
+  transform: scale(1.05);  /* dá uma leve ampliada */
+  text-decoration: underline; /* sublinha ao passar */
+}
+.botao {
+  display: inline-block;
+  background-color: #004080;
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  text-decoration: none;
+  transition: background-color 0.3s, transform 0.3s;
+}
+
+.botao:hover {
+  background-color: #0066cc; /* muda cor do botão */
+  transform: translateY(-3px); /* levanta o botão */
+}
+#sobre p {
+  text-align: justify;
+  text-indent: 2em; /* recuo da primeira linha */
+}
